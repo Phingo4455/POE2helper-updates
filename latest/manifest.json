@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "realm": "poe2",
   "channel": "stable",
-  "version": "1.2026.12.10.f6d1c31d",
-  "contentId": "f6d1c31d2a871c8d450d2b31e6610a651bf5a042498ecf8dbbddc1672ea5db4a",
-  "generatedAt": "2026-12-10T07:38:04.224Z",
+  "version": "1.2026.12.12.c2091e32",
+  "contentId": "c2091e32f68719c030e8426f8b1785fea4f17a6bfad37a354a9665187c231519",
+  "generatedAt": "2026-12-12T09:34:56.159Z",
   "minAppVersion": "0.1.0",
   "sources": [
     "Grinding Gear Games trade2",
@@ -20,8 +20,8 @@
       "id": "translations",
       "name": "poe2-translations.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-translations.json",
-      "sha256": "25a5a4e58dbd380e7399f398f8a98c7a69786cb4b8b3abf62a982fc853873499",
-      "size": 778364
+      "sha256": "3c28361c6c4d04c89849c1818c12b4f58a604d90d5ea30a60a230d723faa2727",
+      "size": 793792
     },
     {
       "id": "supplement",
@@ -34,22 +34,22 @@
       "id": "tradeStats",
       "name": "poe2-trade-stats.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-trade-stats.json",
-      "sha256": "c4624eaaa7b910ede9b85d0fd222953e98b2722361fdc6af5da00f4a63012104",
-      "size": 1555576
+      "sha256": "7fd87488e2c86688aa46ad504857a9bb5a523c2f64050e77f6e7c3ec6ca929c9",
+      "size": 1648365
     },
     {
       "id": "affixes",
       "name": "poe2-affix-data.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-affix-data.json",
-      "sha256": "27d6450a4439a3667f35ebf9a16a15b63bb33651e0b1648b77272456b66b51ca",
-      "size": 1422684
+      "sha256": "aa2573b4805b8cb663f10fe1313cb5f05723807a8ad679d2f524254ad96b10fd",
+      "size": 1516102
     },
     {
       "id": "icons",
       "name": "poe2-icons.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-icons.json",
-      "sha256": "43152b66d80bac6d12cc1e308bac60e5196614389e170eb8b0244eab2f65df97",
-      "size": 724570
+      "sha256": "d8c2c725faa2a7b9fcad54c9225f81c4c51b02be0723190c5f0e4f47b0e68072",
+      "size": 805808
     },
     {
       "id": "zones",
