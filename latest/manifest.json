@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "realm": "poe2",
   "channel": "stable",
-  "version": "1.2026.12.13.9284cab3",
-  "contentId": "9284cab32f6909d1dd868411f45e6412e044d78364dbd0acaed6dab8b3847c75",
-  "generatedAt": "2026-12-13T07:34:20.079Z",
+  "version": "1.2026.12.14.281f3b5c",
+  "contentId": "281f3b5ce982ed1d7012bc3d3ba37cddfb8d35ece224ec21968c068eea1b25cb",
+  "generatedAt": "2026-12-14T07:54:10.951Z",
   "minAppVersion": "0.1.0",
   "sources": [
     "Grinding Gear Games trade2",
@@ -20,8 +20,8 @@
       "id": "translations",
       "name": "poe2-translations.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-translations.json",
-      "sha256": "cca5e4b2647d6ad55402d96cc73d7eb5bc2235ac437588b3d6dbb0bf80827c39",
-      "size": 798087
+      "sha256": "13218f848567c67dd23fa17e85ed696f8da8007429c6ddb7ea7b3c2461f16e6f",
+      "size": 800731
     },
     {
       "id": "supplement",
@@ -34,21 +34,21 @@
       "id": "tradeStats",
       "name": "poe2-trade-stats.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-trade-stats.json",
-      "sha256": "42c45898ba594264c13a34025e64e33f2dd8bb7ab03151957d66d3614eaf44d3",
-      "size": 1718115
+      "sha256": "9d74b894fb7fb1fc1e0e6af3719b822a1dfa1274c242c44da30dbe687db1c926",
+      "size": 1747281
     },
     {
       "id": "affixes",
       "name": "poe2-affix-data.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-affix-data.json",
-      "sha256": "db01de559b3060f805d9b6203f7f6332c5eb986a203c71465deee8c71e25ce9f",
-      "size": 1517756
+      "sha256": "02e958f3122087c233736f594535b483f107ba0ddf5097b13aaadb21aa743990",
+      "size": 1517814
     },
     {
       "id": "icons",
       "name": "poe2-icons.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-icons.json",
-      "sha256": "bcce3ec84462e0120add441daec4c5326c287884165d98ea370cf1a6a4e8ecee",
+      "sha256": "37138ecacf7138b8b54c78c64e2ad5a0764f2333ee08d1065eb6926df03c9e9f",
       "size": 805808
     },
     {
