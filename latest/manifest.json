@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "realm": "poe2",
   "channel": "stable",
-  "version": "1.2026.12.16.f1571707",
-  "contentId": "f1571707cf587c868480494aebac4c2dfde4d95680950f00ef6613d584685871",
-  "generatedAt": "2026-12-16T08:34:18.393Z",
+  "version": "1.2026.12.17.571deb72",
+  "contentId": "571deb722a724c12d1f9c5a9a66bdc689bf552a94d50d4b81e187ba7fb8129a6",
+  "generatedAt": "2026-12-17T00:05:24.282Z",
   "minAppVersion": "0.1.0",
   "sources": [
     "Grinding Gear Games trade2",
@@ -20,8 +20,8 @@
       "id": "translations",
       "name": "poe2-translations.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-translations.json",
-      "sha256": "0d4a730a2b202b1f8b5b9d41d2cfd6503a6b5b1ac27001c69046e5a4a10e71ee",
-      "size": 801453
+      "sha256": "3f95347b416e826665ac724efaa3efba770ec8bdcaebfde6411ce0b78515e556",
+      "size": 801530
     },
     {
       "id": "supplement",
@@ -34,21 +34,21 @@
       "id": "tradeStats",
       "name": "poe2-trade-stats.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-trade-stats.json",
-      "sha256": "012ee5cfb31b8cc13268492577210fc7cfc185a367088ee4fa6085cb2b005df6",
-      "size": 1784845
+      "sha256": "6fc26a297288060495e2439ad4915346a9d117d9e14d557209b321483f118336",
+      "size": 1791459
     },
     {
       "id": "affixes",
       "name": "poe2-affix-data.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-affix-data.json",
-      "sha256": "8b7114411eedd2977af0c8d13421dd65de59f3cec0c51a32ef8724a9291166fe",
+      "sha256": "b8262ce4763fc6a62058f771888cfef74806324a9571b5e10fceec4cc5b4f914",
       "size": 1517922
     },
     {
       "id": "icons",
       "name": "poe2-icons.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-icons.json",
-      "sha256": "40d2bcec3982e7f6ccc4a8efaf3ff6448efab9d9134d1567d913492f19e42885",
+      "sha256": "a8f6bd51267cddcd8943bcbd90acca29926a600a9667dd7b35ff2eb9f790ff5f",
       "size": 805808
     },
     {
