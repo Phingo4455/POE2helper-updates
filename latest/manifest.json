@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "realm": "poe2",
   "channel": "stable",
-  "version": "1.2026.12.29.8fce7342",
-  "contentId": "8fce7342133f8c58bd38cac5b4df4fcf89479f586b38be6b4b5070e5a52b78e8",
-  "generatedAt": "2026-12-29T23:38:54.415Z",
+  "version": "1.2026.12.30.d7d6fcbc",
+  "contentId": "d7d6fcbc1d29f3165caa36c4a1c775466e878bdecf35a73fba4072ac468abdd1",
+  "generatedAt": "2026-12-30T23:49:02.827Z",
   "minAppVersion": "0.1.0",
   "sources": [
     "Grinding Gear Games trade2",
@@ -34,21 +34,21 @@
       "id": "tradeStats",
       "name": "poe2-trade-stats.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-trade-stats.json",
-      "sha256": "06d3b19edfa9a8802e46c63a6d9bc35bf35038c3978ce908a099d6417c0870ef",
-      "size": 1841640
+      "sha256": "496d600da50683184be989ff592b52fd582656d8f19a0dcd38972137bcd163fa",
+      "size": 1842566
     },
     {
       "id": "affixes",
       "name": "poe2-affix-data.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-affix-data.json",
-      "sha256": "1372ae2369b7227453f1d841fcef0ecc53f2d1500d60bb3ceb407214f8e67556",
+      "sha256": "4829774684ef07b47b7a4108d31b0f014ac53970793ed9ab712534e122a8023a",
       "size": 1531849
     },
     {
       "id": "icons",
       "name": "poe2-icons.json",
       "url": "https://raw.githubusercontent.com/Phingo4455/POE2helper-updates/main/latest/poe2-icons.json",
-      "sha256": "9f9cc83a244765bec141c7c10b911a38776b24fc33da9d789365c2bf76d634e1",
+      "sha256": "3050816ec5d50b16c0e55dc0344a52e4b6193400895d2ee4b19e069629b6afc6",
       "size": 810274
     },
     {
